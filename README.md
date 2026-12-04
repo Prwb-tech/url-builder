@@ -7,10 +7,8 @@ URL Builder is a Chrome extension that turns any HTTP or HTTPS address into a ta
 > [**📦 Install URL Builder from Chrome Web Store**](https://chromewebstore.google.com/detail/url-builder/gcclfldffkgcgempiamcecfkpiafkjmf
 ) — free, one click, no sign-up
 <p align="center">
-  <img src="screenshots/url-builder-form.png" alt="utm link generator form filled for a spring newsletter">
+  <img src="url-builder-form.png" alt="utm link generator form filled for a spring newsletter">
 </p>
-
-<!-- СКРИН: попап расширения на любой странице: адрес страницы захвачен в форму, поля source, medium, campaign заполнены, ниже опциональные content и term, внизу строка превью -->
 
 ## What it does
 
@@ -59,12 +57,6 @@ Open the page, click the toolbar icon and fill in the fields the form marks as r
 
 **What happens if a link already has tags?**
 The extension asks what to do: keep your new tags or import the existing set. It never mixes the two, and addresses with duplicate tags cannot be imported.
-
-<p align="center">
-  <img src="screenshots/create-utm-link.png" alt="add utm to url without breaking existing tags">
-</p>
-
-<!-- СКРИН: диалог на ссылке, где уже есть UTM-метки: выбор между keep your tags и import the existing set -->
 
 ## Privacy
 
