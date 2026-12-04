@@ -18,12 +18,6 @@ Saved shortcuts pair a channel name with its source and medium values, which tur
 
 The whole extension weighs about 57 KiB. The store listing is translated into 52 languages, while the interface itself stays in English.
 
-<p align="center">
-  <img src="screenshots/utm-link-creator.png" alt="campaign link generator preview before copying a tagged link">
-</p>
-
-<!-- СКРИН: строка превью с собранной ссылкой: UTM-метки в конце адреса закодированы, рядом кнопка copy -->
-
 ## How it works
 
 Open the page you plan to share and click the icon. The icon works on any page with an http or https address. Fill the required fields, or pick a saved shortcut if one matches the channel. The preview line shows the finished address, and the copy button puts it on the clipboard. There is nothing to sign into, and nothing leaves the window while you work.
